@@ -16,9 +16,7 @@
   --qs-shadow: rgba(15, 23, 42, 0.15);
 }
 
-* {
-  box-sizing: border-box;
-}
+
 
 body {
   font-family: "Space Grotesk", "Segoe UI", sans-serif;
